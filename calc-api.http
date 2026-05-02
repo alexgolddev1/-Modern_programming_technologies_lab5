@@ -1,0 +1,27 @@
+GET http://localhost:8080/health
+
+###
+
+GET http://localhost:8080/api/operations
+
+###
+
+POST http://localhost:8080/api/calculate
+Content-Type: application/json
+
+{
+  "Operation": "add",
+  "Left": 12,
+  "Right": 7
+}
+
+###
+
+POST http://localhost:8080/api/calculate
+Content-Type: application/json
+
+{
+  "Operation": "power",
+  "Left": 2,
+  "Right": 10
+}

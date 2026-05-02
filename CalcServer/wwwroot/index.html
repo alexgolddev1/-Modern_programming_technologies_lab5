@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CalcServer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <main class="workspace">
+      <section class="calculator-card">
+        <div class="card-heading">
+          <h2>Обчислення</h2>
+          <p>Введіть два числа, оберіть операцію та відправте запит на сервер.</p>
+        </div>
+
+        <form id="calcForm" class="calc-form">
+          <label>
+            <span>Перше число</span>
+            <input id="left" name="left" type="number" step="any" value="12" required>
+          </label>
+
+          <label>
+            <span>Операція</span>
+            <select id="operation" name="operation">
+              <option value="add">Додавання</option>
+              <option value="subtract">Віднімання</option>
+              <option value="multiply">Множення</option>
+              <option value="divide">Ділення</option>
+              <option value="power">Степінь</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Друге число</span>
+            <input id="right" name="right" type="number" step="any" value="7" required>
+          </label>
+
+          <button type="submit" class="primary-action">Обчислити</button>
+        </form>
+
+        <div class="result-panel">
+          <div class="result-label">Результат</div>
+          <div id="resultValue" class="result-value">19</div>
+          <div id="resultFormula" class="result-formula">12 + 7 = 19</div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

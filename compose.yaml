@@ -1,0 +1,25 @@
+services:
+  calcserver:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 5s
+
+  calcclient:
+    build:
+      context: .
+      dockerfile: Dockerfile.client
+    depends_on:
+      calcserver:
+        condition: service_healthy
+    environment:
+      CALC_SERVER_URL: http://calcserver:8080
+    profiles:
+      - client

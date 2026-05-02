@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas"
+            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            xmlns:o="urn:schemas-microsoft-com:office:office"
+            xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+            xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"
+            xmlns:v="urn:schemas-microsoft-com:vml"
+            xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
+            xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+            xmlns:w10="urn:schemas-microsoft-com:office:word"
+            xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+            xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup"
+            xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
+            xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
+            xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+            mc:Ignorable="w14 wp14">
+  <w:body>
+    <w:p>
+      <w:pPr><w:pStyle w:val="Title"/></w:pPr>
+      <w:r><w:t>ВІДПОВІДІ НА КОНТРОЛЬНІ ПИТАННЯ</w:t></w:r>
+    </w:p>
+    <w:p>
+      <w:pPr><w:pStyle w:val="Title"/></w:pPr>
+      <w:r><w:t>до лабораторної роботи № 5</w:t></w:r>
+    </w:p>
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>Тема:</w:t></w:r>
+      <w:r><w:t xml:space="preserve"> Створення WEB-сервісу на базі технології WCF</w:t></w:r>
+    </w:p>
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>Мета роботи:</w:t></w:r>
+      <w:r><w:t xml:space="preserve"> навчитися створювати SOAP-сервіси за допомогою технології WCF, налаштовувати взаємодію клієнтської та серверної частин і використовувати контракти сервісу.</w:t></w:r>
+    </w:p>
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>Постановка задачі:</w:t></w:r>
+      <w:r><w:t xml:space="preserve"> розробити WEB-сервіс типу «калькулятор», який реалізує п'ять математичних операцій, забезпечити обмін даними між клієнтом і сервером та підготувати відповіді на контрольні питання лабораторної роботи.</w:t></w:r>
+    </w:p>
+    <w:p>
+      <w:r><w:rPr><w:b/></w:rPr><w:t>Короткі теоретичні відомості:</w:t></w:r>
+      <w:r><w:t xml:space="preserve"> WEB-сервіси забезпечують взаємодію програмних систем через мережу. Для обміну структурованими повідомленнями часто використовується протокол SOAP, а технологія WCF на платформі .NET надає засоби для створення, налаштування та публікації таких сервісів.</w:t></w:r>
+    </w:p>
+
+    <w:p><w:pPr><w:pStyle w:val="HeadingQuestion"/></w:pPr><w:r><w:t>1. Що таке WEB-сервіс?</w:t></w:r></w:p>
+    <w:p><w:r><w:t>WEB-сервісом називають програмну систему, яка забезпечує взаємодію між різними застосунками або комп'ютерами через мережу. Зазвичай WEB-сервіс надає набір методів або операцій, до яких інші програми можуть звертатися віддалено. Обмін даними між клієнтом і сервером відбувається за допомогою стандартних мережевих протоколів, що дає змогу поєднувати системи, створені на різних платформах і різними мовами програмування.</w:t></w:r></w:p>
+
+    <w:p><w:pPr><w:pStyle w:val="HeadingQuestion"/></w:pPr><w:r><w:t>2. Що таке сервіс-орієнтована архітектура? Назвіть основні принципи сервіс-орієнтованої архітектури.</w:t></w:r></w:p>
+    <w:p><w:r><w:t>Сервіс-орієнтована архітектура, або SOA, є підходом до побудови програмних систем, за якого функціональність подається у вигляді окремих сервісів. Кожний сервіс виконує чітко визначене завдання, має стандартний інтерфейс і може використовуватися іншими компонентами системи. Основними принципами SOA є слабке зв'язування між компонентами, стандартизований контракт сервісу, повторне використання сервісів, автономність, незалежність від внутрішньої реалізації, можливість комбінування сервісів та сумісність у розподіленому середовищі.</w:t></w:r></w:p>
+
+    <w:p><w:pPr><w:pStyle w:val="HeadingQuestion"/></w:pPr><w:r><w:t>3. Що таке SOAP?</w:t></w:r></w:p>
+    <w:p><w:r><w:t>SOAP, або Simple Object Access Protocol, це протокол обміну структурованими повідомленнями у розподіленому середовищі. Він використовує формат XML для опису запитів і відповідей та забезпечує стандартизований спосіб взаємодії між клієнтом і сервісом. SOAP часто застосовується там, де важливі формалізований контракт, чітка структура повідомлень і підтримка корпоративних інтеграційних сценаріїв.</w:t></w:r></w:p>
+
+    <w:p><w:pPr><w:pStyle w:val="HeadingQuestion"/></w:pPr><w:r><w:t>4. Для чого використовується WCF?</w:t></w:r></w:p>
+    <w:p><w:r><w:t>WCF, або Windows Communication Foundation, використовується для створення сервіс-орієнтованих застосунків на платформі .NET. За допомогою WCF можна будувати служби, які взаємодіють із клієнтами через різні протоколи та канали зв'язку. Технологія дає змогу налаштовувати адреси сервісів, кінцеві точки, типи прив'язок, формати повідомлень і правила безпеки. WCF зручно застосовувати для реалізації SOAP-сервісів у клієнт-серверних системах.</w:t></w:r></w:p>
+
+    <w:p><w:pPr><w:pStyle w:val="HeadingQuestion"/></w:pPr><w:r><w:t>5. Що таке ServiceContract, DataContract, OperationContract?</w:t></w:r></w:p>
+    <w:p><w:r><w:t>ServiceContract це атрибут, який позначає інтерфейс або клас як контракт сервісу та визначає, які можливості надає служба. OperationContract це атрибут, який вказує, що конкретний метод входить до складу сервісу і може бути викликаний клієнтом. DataContract використовується для опису структури даних, які передаються між клієнтом і сервером. Разом ці елементи формують логіку роботи сервісу: ServiceContract визначає інтерфейс, OperationContract описує доступні операції, а DataContract визначає формат даних.</w:t></w:r></w:p>
+
+    <w:p><w:pPr><w:pStyle w:val="HeadingQuestion"/></w:pPr><w:r><w:t>Висновок</w:t></w:r></w:p>
+    <w:p><w:r><w:t>У ході виконання лабораторної роботи було опрацьовано теоретичні основи WEB-сервісів, сервіс-орієнтованої архітектури, протоколу SOAP і технології WCF. Також було з'ясовано призначення ServiceContract, OperationContract і DataContract у структурі сервісу. Отримані знання є необхідними для побудови клієнт-серверних застосунків, розробки SOAP-сервісів і подальшого виконання практичної частини лабораторної роботи.</w:t></w:r></w:p>
+
+    <w:sectPr>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
